@@ -55,6 +55,16 @@ The automatic captioning feature boasts 95% accuracy while the highlight extract
 
 ---
 
+## **[videos.social](https://videos.social/?utm_source=ftijbkli-ai-video-generation-tools&utm_medium=directory&utm_campaign=listing-wave-d)**
+Turn blogs, PDFs, and prompts into editable faceless videos.
+
+videos.social is for content marketers and social short-form: paste a blog, PDF, or prompt and get an editable script, storyboard, and voiceover instead of a locked one-shot regenerate.
+
+- **Best for:** creators and marketing teams who need long-form to short video without a reshoot.
+- **Start:** free first render; credit packs from $10; 1 credit = 1 render.
+
+One export is enough to judge the cut before buying.
+
 ## **[D-ID](https://d-id.com)**
 
 Photorealistic digital human platform specializing in talking head videos and live streaming avatars.
